@@ -1,2 +1,2 @@
 # calendario-independiente
-Fixture autoactualizable de Independient
+Fixture autoactualizable de Independiente
