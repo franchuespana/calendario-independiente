@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fixture Independiente
+X-WR-TIMEZONE:America/Argentina/Buenos_Aires
+BEGIN:VEVENT
+DTSTAMP:20250807T205209Z
+DTSTART;TZID=America/Argentina/Buenos_Aires:20250810T190000
+DTEND;TZID=America/Argentina/Buenos_Aires:20250810T210000
+SUMMARY:Independiente vs River Plate
+LOCATION:Estadio Libertadores de América
+DESCRIPTION:Partido de local
+BEGIN:VALARM
+TRIGGER:-PT3H
+ACTION:DISPLAY
+DESCRIPTION:Recordatorio de partido - Independiente vs River Plate
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250807T205209Z
+DTSTART;TZID=America/Argentina/Buenos_Aires:20250817T213000
+DTEND;TZID=America/Argentina/Buenos_Aires:20250817T233000
+SUMMARY:Racing Club vs Independiente
+LOCATION:Visitante
+DESCRIPTION:Partido de visitante
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Recordatorio de partido - Racing Club vs Independiente
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250807T205209Z
+DTSTART;TZID=America/Argentina/Buenos_Aires:20250824T180000
+DTEND;TZID=America/Argentina/Buenos_Aires:20250824T200000
+SUMMARY:Independiente vs Boca Juniors
+LOCATION:Estadio Libertadores de América
+DESCRIPTION:Partido de local
+BEGIN:VALARM
+TRIGGER:-PT3H
+ACTION:DISPLAY
+DESCRIPTION:Recordatorio de partido - Independiente vs Boca Juniors
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250807T205209Z
+DTSTART;TZID=America/Argentina/Buenos_Aires:20250901T200000
+DTEND;TZID=America/Argentina/Buenos_Aires:20250901T220000
+SUMMARY:San Lorenzo vs Independiente
+LOCATION:Visitante
+DESCRIPTION:Partido de visitante
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Recordatorio de partido - San Lorenzo vs Independiente
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250807T205209Z
+DTSTART;TZID=America/Argentina/Buenos_Aires:20250908T174500
+DTEND;TZID=America/Argentina/Buenos_Aires:20250908T194500
+SUMMARY:Independiente vs Estudiantes
+LOCATION:Estadio Libertadores de América
+DESCRIPTION:Partido de local
+BEGIN:VALARM
+TRIGGER:-PT3H
+ACTION:DISPLAY
+DESCRIPTION:Recordatorio de partido - Independiente vs Estudiantes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20250807T205209Z
+DTSTART;TZID=America/Argentina/Buenos_Aires:20250915T203000
+DTEND;TZID=America/Argentina/Buenos_Aires:20250915T223000
+SUMMARY:Huracán vs Independiente
+LOCATION:Visitante
+DESCRIPTION:Partido de visitante
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Recordatorio de partido - Huracán vs Independiente
+END:VALARM
+END:VEVENT
+END:VCALENDAR
